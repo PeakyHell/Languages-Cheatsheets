@@ -9,3 +9,4 @@ Cheatsheets for many languages. Formatted the same for easy comparison.
 - Javascript
 - Oz
 - Python
+- Rust
