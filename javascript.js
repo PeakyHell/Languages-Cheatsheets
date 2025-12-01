@@ -1,6 +1,13 @@
 // Javascript Cheatsheet
 
 
+// =============
+// Hello, World!
+// =============
+
+console.log("Hello, World!");
+
+
 // =========
 // Variables
 // =========
